@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 Hi, I'm Sukonrapat 
 
-<!--
-**Sukonrapatrmutl/Sukonrapatrmutl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 RMUTL Student  
+💻 Web Developer  
+🌏 Focusing on Technology for Local Communities  
+🚀 AI & Technology  
+📚 Computer Science
 
-Here are some ideas to get you started:
+## 🌐 Connect with Me
+📷 Instagram: Sukonrapat.
+📧 Email:alphoneugust123@gmail.com
+   Line : Sukonrapat 
+   Facebook: Sukonrapat 
+## 🛠️ Tech Stack
+HTML • CSS • JavaScript • PHP • MySQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Current Goals
+- Build useful web applications
+- Learn AI and Machine Learning
+- Develop technology for local communities
+- ___
